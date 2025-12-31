@@ -21,3 +21,4 @@ Geospatial Data Scientist | Founder | Tech Content Creator
 [lil-course-url]: https://www.linkedin.com/learning/build-with-ai-llm-powered-data-analysis-app-with-python-and-streamlit
 [lil-thumbnail-url]: https://media.licdn.com/dms/image/v2/D4E0DAQHwJoNyLlzdmA/learning-public-crop_675_1200/B4EZk1wd5hHgAY-/0/1757543522591?e=2147483647&v=beta&t=shxtUvktyNL4jb868n9ML8mYwg9g6kOvc4Zm0RctZJI
 
+"# AI-Powered-Data-Analysis-App" 
