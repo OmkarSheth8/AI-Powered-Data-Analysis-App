@@ -7,6 +7,9 @@ import warnings
 import datetime
 import base64
 from io import BytesIO
+import os
+from dotenv import load_dotenv
+
 
 
 st.set_page_config(
@@ -15,8 +18,10 @@ st.set_page_config(
     layout="wide"
 )
 
-# Initialize OpenAI client
-client = openai.OpenAI(api_key=st.secrets["OPENAI_API_KEY"])
+# Load environment variables from .env
+load_dotenv()
+
+client = openai.OpenAI(api_key=os.getenv("OPENAI_API_KEY"))
 
 # Helper function for export
 def export_conversation():
